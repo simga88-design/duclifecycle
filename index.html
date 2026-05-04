@@ -209,7 +209,8 @@
   const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwkBQcMspH8VcY2hmBRvqLbH-SeFngQbEFFtp6lGXVw4pfQ_J-tfude4ELceEHHv8i5/exec"; 
   
   const BUSINESS_TYPE = "라이즈사업";
-  let currentTarget = "청년";
+  const SUBMIT_TARGET = "청년_라이즈";
+  let currentTarget = SUBMIT_TARGET;
   let surveyFlow = [];
   let userData = { age: 0 };
   let submitConfirmResolver = null;
@@ -252,7 +253,7 @@
   }
 
   function initSurvey() {
-    currentTarget = "청년";
+    currentTarget = SUBMIT_TARGET;
     document.getElementById('targetDisplay').innerText = currentTarget;
     surveyFlow = ['aware', 'cesd', 'mkpq', 'sbq', 'audit'];
 
@@ -486,7 +487,7 @@
     }
 
     const payload = {
-        target: "청년",
+        target: SUBMIT_TARGET,
         businessType: BUSINESS_TYPE,
         사업구분: BUSINESS_TYPE,
         user: user,
