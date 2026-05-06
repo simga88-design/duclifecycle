@@ -217,6 +217,7 @@
 
   const DB = {
     aware: { title: "정신건강 인식도", q: ["1. 정신건강문제가 발생했을 시 정신건강서비스(치료, 상담, 입원 등)를 이용해야 한다고 생각합니까?", "2. 정신건강복지센터에 관해 알고 있습니까?", "3. 자살예방 상담전화(109), 정신건강위기 상담전화(1577-0199)를 알고 있습니까?", "4. 정신건강서비스를 받았거나 현재 받고 있습니까?", "5. 알코올 사용 장애가 발생했을 시 정신건강 서비스를 받았거나 현재 받고 있습니까?"], o: [{t:"예",v:"예"}, {t:"아니오",v:"아니오"}] },
+    stigma: { title: "사회적 낙인", desc: "다음 각 문항에서 전문적 상담(심리치료)을 받는 것에 대해 당신이 일반적으로 어떻게 생각하고 느끼는지 답해주시기 바랍니다.", q: ["1. 정서적 혹은 대인관계적인 문제로 인해 상담(심리치료)을 받는 것은 사회적 낙인을 수반한다.", "2. 정서적 혹은 대인관계적인 문제들 때문에 상담(심리치료)을 받는 것은 개인적인 약함이나 부적절함의 표시이다.", "3. 사람들은 다른 사람이 상담(심리치료)을 받은 것을 알게 된다면 그 사람을 덜 좋은 시선으로 볼 것이다.", "4. 상담(심리치료)을 받은 것을 다른 사람에게 숨기는 것은 권할만하다.", "5. 사람들은 전문적인 상담(심리치료)을 받고 있는 사람들을 덜 좋아하는 경향이 있다."], o: [{t:"전혀 아니다",v:1},{t:"아니다",v:2},{t:"그렇다",v:3},{t:"매우 그렇다",v:4}] },
     cesd: { title: "우울 척도 (CES-D)", q: ["1. 평소에는 성가시지 않았던 일이 성가시게 느껴졌다.", "2. 별로 먹고 싶지 않았다 (입맛이 없었다).", "3. 가족이나 친구가 도와주더라도 울적한 기분을 떨칠 수 없었다.", "4. 나도 다른 사람만큼 기분이 좋았다.", "5. 하고 있는 일에 마음을 집중하기가 어려웠다.", "6. 우울했다.", "7. 하는 일마다 힘들게 느꼈다.", "8. 미래에 대해 희망적으로 느꼈다.", "9. 내 인생은 실패작이라고 생각했다.", "10. 무서움을 느꼈다.", "11. 잠을 설쳤다.", "12. 행복했다.", "13. 평소보다 말을 적게 했다.", "14. 외로움을 느꼈다.", "15. 사람들이 불친절했다.", "16. 인생이 즐거웠다.", "17. 울음을 터뜨린 적이 있었다.", "18. 슬픔을 느꼈다.", "19. 사람들이 나를 싫어한다고 느꼈다.", "20. 일을 제대로 진척시킬 수 없었다."], o: [{t:"거의 드물게 (1일 이하)",v:0},{t:"때로 (1-2일)",v:1},{t:"상당히 (3-4일)",v:2},{t:"대부분 (5-7일)",v:3}] },
     gds: { title: "노인 우울 척도 (GDS-SF)", q: ["1. 본인의 삶에 대체로 만족하십니까?", "2. 최근에 활동이나 관심거리가 줄었습니까?", "3. 삶이 공허하다고 느끼십니까?", "4. 자주 싫증을 느끼십니까?", "5. 기분좋게 사시는 편입니까?", "6. 좋지 않은 일이 닥쳐올까 두렵습니까?", "7. 대체로 행복하다고 느끼십니까?", "8. 자주 무기력함을 느끼십니까?", "9. 외출보다는 집안에 있기를 좋아하십니까?", "10. 다른 사람들보다 기억력이 떨어진다고 느끼십니까?", "11. 살아있다는 사실이 기쁘십니까?", "12. 본인의 삶이 가치가 없다고 느끼십니까?", "13. 생활에 활력이 넘치십니까?", "14. 본인의 현실이 절망적이라고 느끼십니까?", "15. 다른 사람들이 대체로 본인보다 낫다고 느끼십니까?"], o: [{t:"예",v:0},{t:"아니오",v:1}] },
     phq: { title: "마음 건강 검사 (PHQ-9)", q: ["1. 기분이 가라앉거나, 우울하거나, 희망이 없다고 느껴진다", "2. 평소 하던 일에 대한 흥미가 없어지거나 즐거움을 느끼지 못했다", "3. 잠들기가 어렵거나 자꾸 깼다, 혹은 너무 많이 잤다", "4. 평소보다 식욕이 줄었다. 혹은 평소보다 많이 먹었다", "5.다른사람들이 눈치 챌 정도로 평소보다 말과 행동이 느려졌다. 혹은 너무 안절부절 못해서 가만히 앉아 있을 수 없었다", "6. 피곤하고 기운이 없었다", "7. 내가 잘못했거나, 실패했다는 생각이 들었다. 혹은 자신과 가족을 실망시켰다고 생각했다", "8. 신문을 읽거나 TV를 보는것과 같은 일상적인 일에도 집중 할 수가 없었다", "9. 차라리 죽는 것이 낫겠다고 생각했다. 혹은 자해할 생각을 했다"], o: [{t:"전혀 아님",v:0}, {t:"며칠 동안",v:1}, {t:"일주일 이상",v:2}, {t:"거의 매일",v:3}] },
@@ -255,7 +256,7 @@
   function initSurvey() {
     currentTarget = SUBMIT_TARGET;
     document.getElementById('targetDisplay').innerText = currentTarget;
-    surveyFlow = ['aware', 'cesd', 'mkpq', 'sbq', 'audit'];
+    surveyFlow = ['aware', 'stigma', 'cesd', 'mkpq', 'sbq', 'audit'];
 
     renderSurveyFlow();
     goStep('info');
@@ -270,6 +271,7 @@
       let html = `<div class="step-content" id="survey_step_${idx}">
         <p class="progress-note">${idx+1} / ${surveyFlow.length}</p>
         <h3>${data.title}</h3>`;
+      if(data.desc) html += `<p class="progress-note">${data.desc}</p>`;
       
       data.q.forEach((q, i) => {
         let opts = Array.isArray(data.o[0]) ? data.o[i] : data.o;
@@ -390,6 +392,11 @@
     };
 
     if(surveyFlow.includes('aware')) { let d = sum('aware', 5); res.details.aware = d.detail; }
+    if(surveyFlow.includes('stigma')) {
+        let d = sum('stigma', 5);
+        res.scores.stigma = { total: d.total, risk: "참고" };
+        res.details.stigma = d.detail;
+    }
     
     if(surveyFlow.includes('cesd')) {
         let raw = sum('cesd', 20);
@@ -457,6 +464,7 @@
     let html = `<table class="result-table"><tr><th>항목</th><th>점수</th><th>판정</th></tr>`;
     if(res.scores.gds) html += `<tr><td>노인우울</td><td>${res.scores.gds.total}</td><td>${res.scores.gds.risk}</td></tr>`;
     if(res.scores.phq) html += `<tr><td>우울(PHQ9)</td><td>${res.scores.phq.total}</td><td>${res.scores.phq.risk}</td></tr>`;
+    if(res.scores.stigma) html += `<tr><td>사회적 낙인</td><td>${res.scores.stigma.total}</td><td>${res.scores.stigma.risk}</td></tr>`;
     if(res.scores.cesd) html += `<tr><td>우울(CESD)</td><td>${res.scores.cesd.total}</td><td>${res.scores.cesd.risk}</td></tr>`;
     if(res.scores.mkpq) html += `<tr><td>정신건강</td><td>${res.scores.mkpq.total}</td><td>${res.scores.mkpq.risk}</td></tr>`;
     if(res.scores.sbqr) html += `<tr><td>자살위험</td><td>${res.scores.sbqr.total}</td><td>${res.scores.sbqr.risk}</td></tr>`;
